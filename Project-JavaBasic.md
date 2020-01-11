@@ -24,15 +24,38 @@ Eclipseを起動したら、プロジェクトの作成をしてください。
 ## 1.3 クラスファイル格納用のパッケージを作成
 >[src]フォルダーを右クリックして、   
 >新規　ー　パッケージ作成を選択   
->パッケージ名：　[Lesson01]   
+>パッケージ名：　[lesson01]   
    
-
 パッケージの基本構造は：   
 
 ```
 src   
-   Lesson01   
+   lesson01   
        Xxxx.java   
-   Lesson02   
-   Lesson03   
+   lesson02   
+   lesson03   
+```
+
+## 1.4 クラスファイルの基本構造（簡易クラス）
+練習用ソースのクラスを作成する。   
+
+>[lessonxx]パッケージ名を右クリックして、   
+>新規　ー　クラス作成を選択   
+>クラス名：　[ABC]   ABC名称は出題に応じて、臨機応変に帰る。例：Calendar.
+
+```
+// ABC.java   
+// ABCの部分はクラスを作る際に適宜に変えてください。   
+// import 文  
+
+package lessonxx;
+
+public class ABC {
+    public static void main(String[] args) throws Exception {
+        
+        //
+        // ここにコード記述する
+        
+    }
+}
 ```
