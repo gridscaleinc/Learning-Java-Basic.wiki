@@ -1,6 +1,6 @@
 ようこそ、Java 基礎教室へ。
 Javaを勉強したい人は [kaw@gridscale.com](mailto:kaw@gridscale.com)へ連絡してください。   
-wechat: [domanthan]
+wechat: [domanthan](weixin://dl/chat?domanthan)
 
 Table Of Contents:
 
