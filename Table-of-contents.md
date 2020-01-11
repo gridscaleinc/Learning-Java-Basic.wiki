@@ -1,4 +1,6 @@
-Welcome to the Learning-Java-Basic wiki!
+ようこそ、Java 基礎教室へ。
+Javaを勉強したい人は [kaw@gridscale.com](mailto:kaw@gridscale.com)へ連絡してください。   
+wechat: [domanthan]
 
 Table Of Contents:
 
@@ -9,5 +11,5 @@ Table Of Contents:
 [2. Workspace-ワークスペースの準備](./Project-JavaBasic)   
 ワークスペースにあるプロジェクト、ソースフォルダー、パッケージ、クラスなどの作成方法。
 
-[３. 自然対数の底を計算](./Napiers-constant)
+[３. 自然対数の底を計算](./Napiers-constant)   
 詳細コードを掲載。
